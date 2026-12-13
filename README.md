@@ -14,6 +14,8 @@ Cross-Validation: Compare model performance using cross-validation scores.
 Hyperparameter Optimization: Improve model performance using GridSearchCV.
 Model Evaluation: Evaluate models using appropriate classification and regression metrics.
 Download Results: Download trained models, prediction results, and cleaned datasets.
+
+
 🧠 Machine Learning Algorithms
 Classification
 Logistic Regression
@@ -27,6 +29,8 @@ Decision Tree Regressor
 Random Forest Regressor
 K-Nearest Neighbors Regressor
 Support Vector Regressor (SVR)
+
+
 📊 Model Evaluation
 Classification Metrics
 Accuracy
@@ -41,6 +45,8 @@ Mean Squared Error (MSE)
 Root Mean Squared Error (RMSE)
 R² Score
 Actual vs Predicted Plot
+
+
 🛠️ Technologies Used
 Python
 Streamlit
@@ -51,12 +57,16 @@ Plotly
 Matplotlib
 Seaborn
 Joblib
+
+
 📂 Project Structure
 ML-AutoPilot/
 │
 ├── main.py
 ├── requirements.txt
 └── README.md
+
+
 ⚙️ Installation and Setup
 1. Clone the Repository
 git clone https://github.com/vakatimahitha152-prog/ML-Autopilot
@@ -66,6 +76,8 @@ cd ML-AutoPilot
 pip install -r requirements.txt
 4. Run the Application
 streamlit run main.py
+
+
 🔄 Project Workflow
 Upload or load a demo dataset.
 Explore the dataset using EDA visualizations.
@@ -77,5 +89,7 @@ Compare machine learning models.
 Optimize model hyperparameters.
 Evaluate the selected model.
 Download the trained model and prediction results.
+
+
 🎯 Project Objective
 The objective of ML AutoPilot is to simplify the machine learning process by providing an automated platform where users can perform end-to-end machine learning tasks through an easy-to-use interface without writing separate code for each step.
