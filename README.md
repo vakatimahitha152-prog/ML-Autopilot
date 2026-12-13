@@ -61,8 +61,9 @@ Joblib
 
 📂 Project Structure
 ML-AutoPilot/
-│
-├── main.py
+
+
+├── app.py
 ├── requirements.txt
 └── README.md
 
